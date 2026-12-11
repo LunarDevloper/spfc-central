@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SPFC Central">
+  <rect width="64" height="64" fill="#111111"/>
+  <rect y="22" width="64" height="7" fill="#E30613"/>
+  <rect y="29" width="64" height="6" fill="#FFFFFF"/>
+  <rect y="35" width="64" height="7" fill="#111111"/>
+  <rect x="0" y="35" width="64" height="7" fill="#2a2a2a"/>
+  <text x="32" y="20" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="15" fill="#FFFFFF" letter-spacing="1">SP</text>
+  <text x="32" y="58" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="15" fill="#FFFFFF" letter-spacing="1">FC</text>
+</svg>

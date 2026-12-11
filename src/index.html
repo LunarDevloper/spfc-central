@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPFC Central — A história não para. A paixão também não.</title>
+  <meta name="description" content="SPFC Central: portal independente de torcedores do São Paulo Futebol Clube, com notícias, elenco, jogos, história e o MorumBIS.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="assets/logos/spfc-central.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav fixed-top" id="siteNav" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand brand" href="#inicio">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Brasao_do_Sao_Paulo_Futebol_Clube.svg" alt="Escudo do São Paulo FC" width="38" height="38" class="brand-crest">
+          <span class="brand-name">SPFC <span>Central</span></span>
+        </a>
+        <button class="navbar-toggler nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto nav-links">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#noticias">Notícias</a></li>
+            <li class="nav-item"><a class="nav-link" href="#jogos">Jogos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#elenco">Elenco</a></li>
+            <li class="nav-item"><a class="nav-link" href="#historia">História</a></li>
+            <li class="nav-item"><a class="nav-link" href="#estadio">Estádio</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="container hero-inner">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7 hero-copy">
+            <p class="hero-kicker">São Paulo Futebol Clube, desde 1930</p>
+            <h1 class="hero-title" id="heroTitle">
+              <span class="hero-line">Muito além</span>
+              <span class="hero-line">de um clube.</span>
+              <span class="hero-line hero-line-outline">Uma história.</span>
+            </h1>
+            <p class="hero-lead">
+              Três Libertadores, três Mundiais e seis Brasileiros contam só uma parte.
+              O SPFC Central reúne notícias, elenco, jogos e a memória do Tricolor
+              num só lugar, feito por torcedores para torcedores.
+            </p>
+            <div class="hero-actions">
+              <a href="#historia" class="btn btn-spfc btn-lg">Explorar o clube</a>
+              <a href="#jogos" class="btn btn-ghost btn-lg">Ver próximos jogos</a>
+            </div>
+            <p class="hero-slogan">A história não para. A paixão também não.</p>
+          </div>
+          <div class="col-lg-5">
+            <figure class="hero-photo">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Est%C3%A1dio_Morumbi.jpg"
+                   alt="Torcida tricolor lotando as arquibancadas do Morumbi em dia de jogo"
+                   width="990" height="701" fetchpriority="high">
+              <figcaption>Morumbi em dia de jogo. Foto: Felipe Lima, CC BY 2.0</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <div class="hero-band" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <section class="section" id="noticias" aria-labelledby="newsTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="newsTitle">Últimas notícias</h2>
+            <p class="section-intro">O que acontece no Tricolor, do CT da Barra Funda a Cotia.</p>
+          </div>
+          <div class="news-search">
+            <label for="newsSearch" class="visually-hidden">Pesquisar notícias</label>
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="search" id="newsSearch" class="form-control" placeholder="Pesquisar notícias" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="filter-bar" id="newsFilters" role="group" aria-label="Filtrar notícias por categoria">
+        </div>
+
+        <p class="demo-note">
+          <i class="bi bi-info-circle" aria-hidden="true"></i>
+          Notícias marcadas como <strong>demonstrativas</strong> são fictícias e servem apenas para ilustrar o portal.
+          Os textos de Memória tricolor trazem fatos históricos verificados.
+        </p>
+
+        <p class="results-count" id="newsCount" aria-live="polite"></p>
+        <div class="row g-4" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="jogos" aria-labelledby="matchesTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="matchesTitle">Próximos jogos</h2>
+            <p class="section-intro">Calendário da próxima temporada.</p>
+          </div>
+        </div>
+        <p class="demo-note demo-note-dark">
+          <i class="bi bi-exclamation-triangle" aria-hidden="true"></i>
+          Tabela <strong>demonstrativa</strong>: datas, horários e confrontos são fictícios.
+          Os escudos dos adversários são monogramas genéricos. Consulte a tabela oficial da federação antes de ir ao estádio.
+        </p>
+        <div class="row g-4" id="matchesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="elenco" aria-labelledby="squadTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title" id="squadTitle">Elenco</h2>
+            <p class="section-intro">Elenco de referência da temporada 2025. Numeração e jogadores podem ter mudado.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="squadFilters" role="group" aria-label="Filtrar jogadores por posição">
+        </div>
+
+        <p class="results-count" id="squadCount" aria-live="polite"></p>
+        <div class="row g-3 g-md-4" id="squadGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="historia" aria-labelledby="historyTitle">
+      <div class="container">
+        <div class="row g-4 g-lg-5 history-intro">
+          <div class="col-lg-5">
+            <h2 class="section-title" id="historyTitle">Uma história escrita em três cores</h2>
+          </div>
+          <div class="col-lg-7">
+            <p class="history-lead">
+              Fundado em 1930 e refundado em 1935, o São Paulo construiu sua grandeza com
+              planejamento, um estádio próprio e gerações de ídolos. Do time da Floresta à
+              era Telê, das noites de Tóquio ao hexa brasileiro, cada década acrescentou
+              uma camada a essa trajetória.
+            </p>
+          </div>
+        </div>
+
+        <ul class="trophy-row" id="trophyRow" aria-label="Principais conquistas"></ul>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline-toolbar">
+            <h3 class="timeline-heading">Linha do tempo</h3>
+            <div class="filter-bar filter-bar-compact" id="timelineFilters" role="group" aria-label="Filtrar linha do tempo">
+              <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">Tudo</button>
+              <button type="button" class="filter-btn" data-filter="titulo" aria-pressed="false">Conquistas</button>
+              <button type="button" class="filter-btn" data-filter="marco" aria-pressed="false">Marcos do clube</button>
+            </div>
+          </div>
+          <div class="timeline-body">
+            <div class="timeline-rail" id="timelineRail" role="tablist" aria-label="Anos da história do clube"></div>
+            <article class="timeline-panel" id="timelinePanel" role="tabpanel" tabindex="0" aria-live="polite"></article>
+          </div>
+          <div class="timeline-nav">
+            <button type="button" class="btn btn-outline-ink btn-sm" id="timelinePrev"><i class="bi bi-arrow-left" aria-hidden="true"></i> Anterior</button>
+            <button type="button" class="btn btn-outline-ink btn-sm" id="timelineNext">Próximo <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stadium" id="estadio" aria-labelledby="stadiumTitle">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-7">
+            <figure class="stadium-photo">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Est%C3%A1dio_do_Morumbi%2C_2018.jpg/1280px-Est%C3%A1dio_do_Morumbi%2C_2018.jpg"
+                   alt="Interior do Morumbi à noite, com gramado iluminado e arquibancadas vermelhas"
+                   width="1280" height="853" loading="lazy">
+              <figcaption>Morumbi à noite, 2018. Foto: Horcoff, CC BY 4.0</figcaption>
+            </figure>
+          </div>
+          <div class="col-lg-5">
+            <h2 class="section-title" id="stadiumTitle">MorumBIS</h2>
+            <p class="stadium-lead">
+              Oficialmente Estádio Cícero Pompeu de Toledo, o Morumbi é a casa do São Paulo
+              desde 1960. Um dos maiores estádios particulares do Brasil, recebeu finais de
+              Libertadores, decisões de Brasileiro e a abertura da Copa América de 2019.
+            </p>
+            <dl class="stadium-facts">
+              <div>
+                <dt>Inauguração</dt>
+                <dd>2 de outubro de 1960</dd>
+              </div>
+              <div>
+                <dt>Capacidade</dt>
+                <dd>Cerca de 66 mil lugares</dd>
+              </div>
+              <div>
+                <dt>Projeto</dt>
+                <dd>Vilanova Artigas</dd>
+              </div>
+              <div>
+                <dt>Endereço</dt>
+                <dd>Praça Roberto Gomes Pedrosa, 1, Morumbi, São Paulo, SP</dd>
+              </div>
+            </dl>
+            <a class="btn btn-outline-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Est%C3%A1dio+do+Morumbi+S%C3%A3o+Paulo" target="_blank" rel="noopener">
+              <i class="bi bi-geo-alt" aria-hidden="true"></i> Abrir no mapa
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4 curiosities">
+          <div class="col-md-4">
+            <article class="curiosity">
+              <h3>Dez anos de obra</h3>
+              <p>O estádio foi inaugurado em 1960 ainda incompleto. A conclusão só aconteceu em 1970, quando passou a receber públicos ainda maiores.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="curiosity">
+              <h3>Concreto modernista</h3>
+              <p>O projeto de Vilanova Artigas, um dos nomes centrais da arquitetura paulista, aposta no concreto aparente e na grande forma oval.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="curiosity">
+              <h3>Um novo nome</h3>
+              <p>Desde 2024, um acordo de naming rights deu ao estádio o nome MorumBIS, sem mudar o nome oficial nem o apelido que o torcedor usa há décadas.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletterTitle">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-5">
+            <h2 class="newsletter-title" id="newsletterTitle">Receba o resumo da semana</h2>
+            <p class="newsletter-text">Um e-mail por semana com as principais notícias do Tricolor.</p>
+          </div>
+          <div class="col-lg-7">
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label for="nlName" class="form-label">Nome</label>
+                  <input type="text" class="form-control" id="nlName" name="name" autocomplete="name" required minlength="2">
+                  <div class="invalid-feedback" id="nlNameError"></div>
+                </div>
+                <div class="col-sm-6">
+                  <label for="nlEmail" class="form-label">E-mail</label>
+                  <input type="email" class="form-control" id="nlEmail" name="email" autocomplete="email" required>
+                  <div class="invalid-feedback" id="nlEmailError"></div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="nlConsent" name="consent" required>
+                    <label class="form-check-label" for="nlConsent">Concordo em receber e-mails do SPFC Central.</label>
+                    <div class="invalid-feedback">Marque esta opção para continuar.</div>
+                  </div>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                  <button type="submit" class="btn btn-spfc">Inscrever-se</button>
+                  <small class="form-hint">Demonstração local: nenhum dado é enviado ou armazenado.</small>
+                </div>
+              </div>
+              <div class="form-result" id="nlResult" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-5">
+          <a class="brand brand-footer" href="#inicio">
+            <img src="assets/logos/spfc-central.svg" alt="" width="44" height="44">
+            <span class="brand-name">SPFC <span>Central</span></span>
+          </a>
+          <p class="footer-slogan">A história não para. A paixão também não.</p>
+          <p class="footer-disclaimer">
+            Projeto independente, sem vínculo oficial com o São Paulo Futebol Clube.
+            Marcas e escudos pertencem aos seus respectivos titulares.
+          </p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-heading">Navegação</h2>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#noticias">Notícias</a></li>
+            <li><a href="#jogos">Jogos</a></li>
+            <li><a href="#elenco">Elenco</a></li>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#estadio">Estádio</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2 class="footer-heading">Canais oficiais do clube</h2>
+          <ul class="footer-links footer-social">
+            <li><a href="https://www.saopaulofc.net/" target="_blank" rel="noopener"><i class="bi bi-globe2" aria-hidden="true"></i> saopaulofc.net</a></li>
+            <li><a href="https://www.instagram.com/saopaulofc/" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram</a></li>
+            <li><a href="https://x.com/SaoPauloFC" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i> X</a></li>
+            <li><a href="https://www.youtube.com/@saopaulofc" target="_blank" rel="noopener"><i class="bi bi-youtube" aria-hidden="true"></i> YouTube</a></li>
+            <li><a href="https://www.facebook.com/saopaulofc" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i> Facebook</a></li>
+            <li><a href="https://www.tiktok.com/@saopaulofc" target="_blank" rel="noopener"><i class="bi bi-tiktok" aria-hidden="true"></i> TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Desenvolvido por <strong>Rafael</strong>.</p>
+        <p>Feito com HTML5, CSS3, JavaScript e Bootstrap 5.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade news-modal" id="newsModal" tabindex="-1" aria-labelledby="newsModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <img class="news-modal-img" id="newsModalImg" src="assets/logos/spfc-central.svg" alt="">
+        <div class="modal-header">
+          <div>
+            <div class="news-meta" id="newsModalMeta"></div>
+            <h2 class="modal-title" id="newsModalTitle"></h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body" id="newsModalBody"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-ink" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/news.js"></script>
+  <script src="js/players.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
